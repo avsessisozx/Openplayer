@@ -18,6 +18,7 @@ permissions:
 
 jobs:
   build:
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -61,10 +62,12 @@ jobs:
   # GPL "Corresponding Source" for the mpv/FFmpeg libraries in the APK (docs/mpv-licenses.md).
   # The release needs it: no source bundle, no release.
   native-sources:
+    timeout-minutes: 30
     if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.release_tag != '') || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     uses: ./.github/workflows/native-sources.yml
 
   release:
+    timeout-minutes: 30
     needs: [build, native-sources]
     # Etiketle, elle ya da ana dala gönderimde (sürüm numarası yeni ise) yayınlanır.
     if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.release_tag != '') || (github.event_name == 'push' && github.ref == 'refs/heads/main')
