@@ -3,7 +3,7 @@ OpenPlayer - third-party notices
 
 OpenPlayer is free software licensed under the GNU Affero General Public
 License version 3 (AGPL-3.0). Its source code is public:
-https://github.com/avsessisozx/Openplayer
+https://github.com/bengutamga/Openplayer
 
 OpenPlayer plays media with libmpv, bundled through the Android library
 io.github.abdallahmehiz:mpv-android-lib 0.1.12. The native code in that

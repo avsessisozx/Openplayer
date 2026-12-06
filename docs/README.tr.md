@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/avsessisozx/Openplayer/releases"><img src="https://img.shields.io/github/v/release/avsessisozx/Openplayer?include_prereleases&label=download" alt="release"></a>
+  <a href="https://github.com/bengutamga/Openplayer/releases"><img src="https://img.shields.io/github/v/release/bengutamga/Openplayer?include_prereleases&label=download" alt="release"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/avsessisozx/Openplayer" alt="AGPLv3"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/bengutamga/Openplayer" alt="AGPLv3"></a>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 ---
 
-> ⬇️ **İndir:** [Android (APK)](https://github.com/avsessisozx/Openplayer/releases) (en üstteki sürümde `OpenPlayer.apk`)
+> ⬇️ **İndir:** [Android (APK)](https://github.com/bengutamga/Openplayer/releases) (en üstteki sürümde `OpenPlayer.apk`)
 
 ## Nedir
 
@@ -41,11 +41,11 @@ Uygulama 12 dilde kullanılabilir. Çeviriler makine çevirisidir ve ana dili ko
 
 ## İndirme
 
-[Sürümler sayfasından](https://github.com/avsessisozx/Openplayer/releases) `OpenPlayer.apk` dosyasını indirip kurun (Android 7.0+). "Bilinmeyen kaynaklardan kurulum" izni gerekebilir.
+[Sürümler sayfasından](https://github.com/bengutamga/Openplayer/releases) `OpenPlayer.apk` dosyasını indirip kurun (Android 7.0+). "Bilinmeyen kaynaklardan kurulum" izni gerekebilir.
 
 > **Yalnızca Releases sayfasından indirin.** İmza anahtarı herkese açıktır (açık kaynak); başka bir yerden gelen APK, gerçek uygulamanın üstüne kurulan değiştirilmiş bir kopya olabilir.
 
-> **Durum: beta.** CI ve emülatörde derlenip sınandı, gerçek cihazlarda henüz kapsamlı sınanmadı. Hataları [Issues](https://github.com/avsessisozx/Openplayer/issues) bölümünden bildirin.
+> **Durum: beta.** CI ve emülatörde derlenip sınandı, gerçek cihazlarda henüz kapsamlı sınanmadı. Hataları [Issues](https://github.com/bengutamga/Openplayer/issues) bölümünden bildirin.
 
 ## Özellikler
 

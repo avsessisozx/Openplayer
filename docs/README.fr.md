@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/avsessisozx/Openplayer/releases"><img src="https://img.shields.io/github/v/release/avsessisozx/Openplayer?include_prereleases&label=download" alt="release"></a>
+  <a href="https://github.com/bengutamga/Openplayer/releases"><img src="https://img.shields.io/github/v/release/bengutamga/Openplayer?include_prereleases&label=download" alt="release"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/avsessisozx/Openplayer" alt="AGPLv3"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/bengutamga/Openplayer" alt="AGPLv3"></a>
 </p>
 
 <p align="center">
@@ -39,11 +39,11 @@ L'application est disponible en 12 langues. Les traductions sont automatiques et
 
 ## Téléchargement
 
-Téléchargez `OpenPlayer.apk` depuis la [page des versions](https://github.com/avsessisozx/Openplayer/releases) et installez-le (Android 7.0+). Vous devrez peut-être autoriser les sources inconnues.
+Téléchargez `OpenPlayer.apk` depuis la [page des versions](https://github.com/bengutamga/Openplayer/releases) et installez-le (Android 7.0+). Vous devrez peut-être autoriser les sources inconnues.
 
 > **Téléchargez uniquement depuis la page des versions.** La clé de signature est publique (open source) ; un APK provenant d'ailleurs pourrait être une copie modifiée qui s'installe par-dessus la vraie application.
 
-> **Statut : bêta.** Compilé et testé sur CI et émulateur, mais pas encore largement testé sur de vrais appareils. Signalez les problèmes dans [Issues](https://github.com/avsessisozx/Openplayer/issues).
+> **Statut : bêta.** Compilé et testé sur CI et émulateur, mais pas encore largement testé sur de vrais appareils. Signalez les problèmes dans [Issues](https://github.com/bengutamga/Openplayer/issues).
 
 ## Fonctions
 

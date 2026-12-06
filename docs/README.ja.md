@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/avsessisozx/Openplayer/releases"><img src="https://img.shields.io/github/v/release/avsessisozx/Openplayer?include_prereleases&label=download" alt="release"></a>
+  <a href="https://github.com/bengutamga/Openplayer/releases"><img src="https://img.shields.io/github/v/release/bengutamga/Openplayer?include_prereleases&label=download" alt="release"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/avsessisozx/Openplayer" alt="AGPLv3"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/bengutamga/Openplayer" alt="AGPLv3"></a>
 </p>
 
 <p align="center">
@@ -39,11 +39,11 @@ OpenPlayer は、広告もトラッキングもないオープンソースの An
 
 ## ダウンロード
 
-[リリースページ](https://github.com/avsessisozx/Openplayer/releases)から `OpenPlayer.apk` をダウンロードしてインストールしてください（Android 7.0 以上）。提供元不明のアプリのインストールを許可する必要がある場合があります。
+[リリースページ](https://github.com/bengutamga/Openplayer/releases)から `OpenPlayer.apk` をダウンロードしてインストールしてください（Android 7.0 以上）。提供元不明のアプリのインストールを許可する必要がある場合があります。
 
 > **ダウンロードはリリースページからのみ行ってください。** 署名キーは公開されています(オープンソース)。他の場所の APK は、本物のアプリに上書きインストールされる改ざん版かもしれません。
 
-> **ステータス：ベータ版。** CI とエミュレーターでビルド・テスト済みですが、実機での十分なテストはまだです。問題は [Issues](https://github.com/avsessisozx/Openplayer/issues) へご報告ください。
+> **ステータス：ベータ版。** CI とエミュレーターでビルド・テスト済みですが、実機での十分なテストはまだです。問題は [Issues](https://github.com/bengutamga/Openplayer/issues) へご報告ください。
 
 ## 機能
 

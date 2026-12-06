@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/avsessisozx/Openplayer/releases/latest"><img src="https://img.shields.io/github/v/release/avsessisozx/Openplayer?include_prereleases&label=download" alt="Latest release"></a>
+  <a href="https://github.com/bengutamga/Openplayer/releases/latest"><img src="https://img.shields.io/github/v/release/bengutamga/Openplayer?include_prereleases&label=download" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/avsessisozx/Openplayer" alt="AGPLv3 license"></a>
-  <img src="https://img.shields.io/github/downloads/avsessisozx/Openplayer/total?color=555" alt="Downloads">
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/bengutamga/Openplayer" alt="AGPLv3 license"></a>
+  <img src="https://img.shields.io/github/downloads/bengutamga/Openplayer/total?color=555" alt="Downloads">
 </p>
 
 <p align="center">

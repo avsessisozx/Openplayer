@@ -206,7 +206,7 @@ class SettingsActivity : AppCompatActivity() {
         }
         section(Tx.s(R.string.settingsac_039))
         action("OpenPlayer ${versionName()}", Tx.s(R.string.settingsac_040)) {
-            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/avsessisozx/Openplayer")))
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/bengutamga/Openplayer")))
         }
     }
 

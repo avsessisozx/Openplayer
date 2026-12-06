@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/avsessisozx/Openplayer/releases"><img src="https://img.shields.io/github/v/release/avsessisozx/Openplayer?include_prereleases&label=download" alt="release"></a>
+  <a href="https://github.com/bengutamga/Openplayer/releases"><img src="https://img.shields.io/github/v/release/bengutamga/Openplayer?include_prereleases&label=download" alt="release"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/avsessisozx/Openplayer" alt="AGPLv3"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/bengutamga/Openplayer" alt="AGPLv3"></a>
 </p>
 
 <p align="center">
@@ -41,11 +41,11 @@ OpenPlayer مشغّل فيديو مفتوح المصدر لأندرويد، بل
 
 ## التنزيل
 
-نزّل `OpenPlayer.apk` من [صفحة الإصدارات](https://github.com/avsessisozx/Openplayer/releases) وثبّته (أندرويد 7.0 أو أحدث). قد تحتاج إلى السماح بالتثبيت من مصادر غير معروفة.
+نزّل `OpenPlayer.apk` من [صفحة الإصدارات](https://github.com/bengutamga/Openplayer/releases) وثبّته (أندرويد 7.0 أو أحدث). قد تحتاج إلى السماح بالتثبيت من مصادر غير معروفة.
 
 > **نزّل التطبيق من صفحة الإصدارات فقط.** مفتاح التوقيع علني (مفتوح المصدر)؛ قد يكون ملف APK من مصدر آخر نسخة معدّلة تُثبَّت فوق التطبيق الأصلي.
 
-> **الحالة: تجريبي (بيتا).** بُني واختُبر على CI ومحاكي، لكن لم يُختبر على نطاق واسع على أجهزة حقيقية. أبلغ عن المشكلات في [Issues](https://github.com/avsessisozx/Openplayer/issues).
+> **الحالة: تجريبي (بيتا).** بُني واختُبر على CI ومحاكي، لكن لم يُختبر على نطاق واسع على أجهزة حقيقية. أبلغ عن المشكلات في [Issues](https://github.com/bengutamga/Openplayer/issues).
 
 ## الميزات
 

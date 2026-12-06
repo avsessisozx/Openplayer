@@ -1,3 +1,7 @@
+# 1.0.0-beta24
+
+GitHub kullanıcı adı değişti (avsessisozx → bengutamga). Ayarlar'daki proje bağlantısı ve lisans sayfası yeni adresi gösteriyor. Oynatma tarafında değişiklik yok; beta23'teki mpv motoru aynen duruyor.
+
 # 1.0.0-beta23
 
 Oynatma motoru baştan değişti: video ve müzik artık **mpv** (libmpv + FFmpeg) ile çalıyor. ExoPlayer ve VLC tamamen kaldırıldı. Derleme ve birim testleri geçti; gerçek cihazda 4K akıcılığı henüz denenmedi.

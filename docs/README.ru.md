@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/avsessisozx/Openplayer/releases"><img src="https://img.shields.io/github/v/release/avsessisozx/Openplayer?include_prereleases&label=download" alt="release"></a>
+  <a href="https://github.com/bengutamga/Openplayer/releases"><img src="https://img.shields.io/github/v/release/bengutamga/Openplayer?include_prereleases&label=download" alt="release"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/avsessisozx/Openplayer" alt="AGPLv3"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/github/license/bengutamga/Openplayer" alt="AGPLv3"></a>
 </p>
 
 <p align="center">
@@ -39,11 +39,11 @@ OpenPlayer — видеоплеер для Android с открытым исхо�
 
 ## Загрузка
 
-Скачайте `OpenPlayer.apk` на [странице релизов](https://github.com/avsessisozx/Openplayer/releases) и установите (Android 7.0+). Возможно, потребуется разрешить установку из неизвестных источников.
+Скачайте `OpenPlayer.apk` на [странице релизов](https://github.com/bengutamga/Openplayer/releases) и установите (Android 7.0+). Возможно, потребуется разрешить установку из неизвестных источников.
 
 > **Скачивайте только со страницы релизов.** Ключ подписи открыт (открытый исходный код); APK из другого источника может оказаться изменённой копией, которая устанавливается поверх настоящего приложения.
 
-> **Статус: бета.** Собрано и проверено на CI и эмуляторе, но пока не проверено широко на реальных устройствах. О проблемах сообщайте в [Issues](https://github.com/avsessisozx/Openplayer/issues).
+> **Статус: бета.** Собрано и проверено на CI и эмуляторе, но пока не проверено широко на реальных устройствах. О проблемах сообщайте в [Issues](https://github.com/bengutamga/Openplayer/issues).
 
 ## Возможности
 
