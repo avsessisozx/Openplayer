@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="../README.md">English</a> ·
+  <a href="README.en.md">English</a> ·
   <b>Türkçe</b> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.fr.md">Français</a> ·
@@ -30,6 +30,8 @@
 </p>
 
 ---
+
+> ⬇️ **İndir:** [Android (APK)](https://github.com/avsessisozx/Openplayer/releases) (en üstteki sürümde `OpenPlayer.apk`)
 
 ## Nedir
 
