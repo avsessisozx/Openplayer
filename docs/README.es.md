@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="../README.md">English</a> ·
+  <a href="README.tr.md">English</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <b>Español</b> ·
   <a href="README.fr.md">Français</a> ·
